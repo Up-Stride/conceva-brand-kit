@@ -25,6 +25,7 @@ Conceva is the image app for architects and interior designers: screenshot a Ske
 | Components | 7:3 |
 | Imagery | 7:4 |
 | Image direction | 41:16 (the photography: mood board, rules, prompts, how to put the app on a screen; the references are never posted or used as model input) |
+| Image library | 53:16 (every made-up image with the app's read: 50 pairs as `Image/library/<name>/Before` and `/After` with a Read tile between, and 58 `Image/library/<name>/Reference`, each beside its read. Copy a Read tile to get the scan and part boxes already placed) |
 | App screens | 7:5. Desktop, use these first: `App screen/Project` 36:85, `App screen/View` 36:184, `App screen/Edit` 36:268, and `Laptop` 36:369 (its `Screen` instance swaps to any App screen). Phone screens only for posts about the phone: Drop 15:7, Read 15:42, Six 15:95, Compare 15:145, Change 15:186 |
 | Ben's grid | 39:16 (the brief for the first nine: the profile grid, a card per post with its point, headline, what to show and caption, and the module grid with four example layouts) |
 | First nine | 7:6 (earlier drafts of the launch posts) |
@@ -96,7 +97,7 @@ fin-kitchen-fluted "Box edit" is the island changed to green marble. Its Render 
 - **Two focus points:** the headline, and the one thing being shown (the app, the compare handle, a box round a part, the six options). One action per frame.
 - **Show the app on a laptop.** Use `Laptop` with an `App screen`. Phones only when the post is about the phone. Cursors only when something is being clicked.
 - Headline in `Post/Headline`, two lines at most. Then at most one line of `Post/Body`, or a short list. Labels in `Post/Label`, 2 to 4 words.
-- Scans and part boxes (`Scan`, `Part box`) can go on any image: box the part the post is about, label it with what it is.
+- Scans and part boxes (`Scan`, `Part box`) can go on any image: box the part the post is about, label it with what it is. Every image on Image library already has its read placed: start from that Read tile.
 - The sign-off (`Sign-off`) on posts that need the logo and URL; type-only posts can leave it off.
 - Carousels: one frame per slide, a "n / total" counter, each slide one step.
 - Animated posts: draw every key frame in order as separate frames, named "Post · Frame n", and write the motion under them (what moves, how long). Straight cuts, never fades. Quick eased movement on the app, slow on the camera. A static can carry one small loop (a scan line, a count ticking) if posted as a short video.
