@@ -7,7 +7,8 @@ description: Design Conceva social posts (Instagram, LinkedIn, Facebook) in the 
 
 Conceva is the image app for architects and interior designers: screenshot a SketchUp or Revit view and get the finished room, no prompts. This skill builds its social posts in one Figma file, using that file's own components, images, colour variables and text styles. Never draw a part of the app freehand when a component exists.
 
-**File:** https://www.figma.com/design/0h5Wh18unZkeec8MTTv1DE/Conceva (fileKey `0h5Wh18unZkeec8MTTv1DE`)
+**File:** https://www.figma.com/design/0h5Wh18unZkeec8MTTv1DE/Conceva (fileKey `0h5Wh18unZkeec8MTTv1DE`). It is view-only by link: if you can't write to it, ask the user to duplicate it to their drafts and give you the copy's link. Node ids stay the same in a duplicate.
+**Kit:** https://github.com/Up-Stride/conceva-brand-kit
 
 ## Before you start
 1. Load the Figma `figma-use` skill before every `use_figma` call, and call `create_session` with the fileKey first.
@@ -23,6 +24,7 @@ Conceva is the image app for architects and interior designers: screenshot a Ske
 | Foundations | 7:2 |
 | Components | 7:3 |
 | Imagery | 7:4 |
+| Image direction | 41:16 (the photography: mood board, rules, prompts, how to put the app on a screen; the references are never posted or used as model input) |
 | App screens | 7:5. Desktop, use these first: `App screen/Project` 36:85, `App screen/View` 36:184, `App screen/Edit` 36:268, and `Laptop` 36:369 (its `Screen` instance swaps to any App screen). Phone screens only for posts about the phone: Drop 15:7, Read 15:42, Six 15:95, Compare 15:145, Change 15:186 |
 | Ben's grid | 39:16 (the brief for the first nine: the profile grid, a card per post with its point, headline, what to show and caption, and the module grid with four example layouts) |
 | First nine | 7:6 (earlier drafts of the launch posts) |
@@ -104,6 +106,7 @@ fin-kitchen-fluted "Box edit" is the island changed to green marble. Its Render 
 - Words to use: screenshot, view, the room, visual, render, as drawn, your client, in seconds, no prompts.
 - Never: AI magic, revolutionary, game-changer, unleash, stunning, prompt engineering, "generate" in headlines, exclamation marks.
 - Facts you may use: about 35 seconds a visual; six visuals from one screenshot; up to 4 views of one room; upscale to 4K; works with SketchUp and Revit; 3 images free; plans a month before VAT: Light £29 (100 credits), Pro £59 (250), Premium £99 (500), Team £129 (800, a login for everyone); one credit is one image, edit or upscale; top-ups 50 for £15, 150 for £39, 500 for £119; conceva.ai.
+- New photography follows `IMAGE-DIRECTION.md`: screens generated blank, the real App screen placed in Figma.
 - Never use images of real client projects. Only the made-up rooms in the Imagery page and kit.
 - After building, take a screenshot (`get_screenshot`) and check: nothing clipped, no text over busy image areas, headline two lines, everything on the module, layout different from its neighbours.
 

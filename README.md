@@ -2,8 +2,24 @@
 
 Everything you need to design Conceva posts. The Figma file is the main tool. This folder has the same assets as plain files.
 
-**Figma:** https://www.figma.com/design/0h5Wh18unZkeec8MTTv1DE/Conceva
+**Figma:** https://www.figma.com/design/0h5Wh18unZkeec8MTTv1DE/Conceva (anyone with the link can view; duplicate it to your drafts to build in it)
 Start on the Cover page. It explains the pages, the rules and what to say.
+
+## Add it to your Claude
+Give Claude this link and say: "Install the conceva-posts skill from https://github.com/Up-Stride/conceva-brand-kit and use it to make Conceva posts."
+
+Or by hand, in Claude Code:
+
+```bash
+git clone https://github.com/Up-Stride/conceva-brand-kit.git && cp -R conceva-brand-kit/claude-skill/conceva-posts ~/.claude/skills/
+```
+
+In the Claude app: download `claude-skill/conceva-posts` as a zip and upload it under Settings → Capabilities → Skills. Connect the Figma connector too. Full steps are in `claude-skill/README.md`.
+
+## Start here
+- `FIRST-NINE.md`: the brief for the profile's first nine posts.
+- `IMAGE-DIRECTION.md`: how the photography looks, with prompts to make it.
+- `message/message.md`: what Conceva says.
 
 ## Fonts (install both, Regular only)
 - **Satoshi Regular**, free from https://www.fontshare.com/fonts/satoshi, is for headlines and body. Until it's installed, the Figma text styles use DM Sans as a stand-in. Once it is, edit the six Satoshi styles once.
