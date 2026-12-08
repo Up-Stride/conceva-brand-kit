@@ -1,0 +1,108 @@
+{
+  "$description": "Conceva AI brand kit v1.0.0",
+  "colour": {
+    "ink": {
+      "$type": "color",
+      "$value": "#111111",
+      "$description": "Text, the main button, the dark ground",
+      "dark": {
+        "$type": "color",
+        "$value": "#f2f2ee"
+      }
+    },
+    "graphite": {
+      "$type": "color",
+      "$value": "#3a3a38",
+      "$description": "Body copy on light",
+      "dark": {
+        "$type": "color",
+        "$value": "#c9c9c5"
+      }
+    },
+    "steel": {
+      "$type": "color",
+      "$value": "#8c8c88",
+      "$description": "Labels and quiet notes",
+      "dark": {
+        "$type": "color",
+        "$value": "#8c8c88"
+      }
+    },
+    "mist": {
+      "$type": "color",
+      "$value": "#d8d8d4",
+      "$description": "Rules and hairlines at full strength",
+      "dark": {
+        "$type": "color",
+        "$value": "#2c2b29"
+      }
+    },
+    "bone": {
+      "$type": "color",
+      "$value": "#efefec",
+      "$description": "Placeholders and the grid",
+      "dark": {
+        "$type": "color",
+        "$value": "#201f1d"
+      }
+    },
+    "paper": {
+      "$type": "color",
+      "$value": "#f5f5f2",
+      "$description": "The page in light",
+      "dark": {
+        "$type": "color",
+        "$value": "#111111"
+      }
+    },
+    "white": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "Panels and cards in light",
+      "dark": {
+        "$type": "color",
+        "$value": "#1a1a19"
+      }
+    },
+    "sage": {
+      "$type": "color",
+      "$value": "#c7cdb8",
+      "$description": "The one thing to act on: Create account, the featured plan"
+    },
+    "plaster": {
+      "$type": "color",
+      "$value": "#e7dfd3",
+      "$description": "Worked examples: in and out, the how-it-works card"
+    }
+  },
+  "font": {
+    "sans": {
+      "$type": "fontFamily",
+      "$value": [
+        "Satoshi",
+        "Helvetica Neue",
+        "Arial",
+        "sans-serif"
+      ]
+    },
+    "label": {
+      "$type": "fontFamily",
+      "$value": [
+        "Lexend Tera",
+        "Satoshi",
+        "Arial",
+        "sans-serif"
+      ]
+    }
+  },
+  "radius": {
+    "card": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "control": {
+      "$type": "dimension",
+      "$value": "3px"
+    }
+  }
+}

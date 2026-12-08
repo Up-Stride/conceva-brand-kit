@@ -1,0 +1,43 @@
+{
+  "$note": "What Conceva says and how it shows it. The one source for the brand kit's Message, Showing it and First nine sections, and for the Figma file. Keep every claim true to the app and the site.",
+  "line": "From screenshot to realistic render in seconds.",
+  "what": "Conceva is the image app for architects and interior designers, with video soon. Screenshot a SketchUp or Revit view and show clients the finished room, no prompts.",
+  "for": ["Interior designers", "Architects", "Kitchen and joinery studios", "Students and crits"],
+  "benefits": [
+    { "title": "No prompts", "line": "It reads the view and writes its own brief. There's nothing to type." },
+    { "title": "From the screenshot you already have", "line": "SketchUp, Revit, an axo, a sketch or anything on your screen. Up to four views of one room." },
+    { "title": "Seconds, not days", "line": "Each visual lands in about 35 seconds, while the client is still in the room." },
+    { "title": "Six options at once", "line": "Six finished takes on one view, so the client chooses, not you." },
+    { "title": "Your room, as drawn", "line": "Walls, openings and joinery stay where you put them. It finishes your design, it doesn't redesign it." },
+    { "title": "Change one part, keep the rest", "line": "Tap a change, or box a part and say what it should be. Each edit is a new version." },
+    { "title": "Interiors and exteriors", "line": "Kitchens, living rooms and joinery as much as elevations and gardens." },
+    { "title": "Free to try", "line": "Three images free. Then a plan, or top up any time." }
+  ],
+  "proof": ["About 35 seconds a visual", "Six visuals from one screenshot", "Up to 4 views of one room", "Upscale to 4K", "Works with SketchUp and Revit"],
+  "words": {
+    "use": ["screenshot", "view", "the room", "visual", "render", "finished", "as drawn", "your client", "in seconds", "no prompts"],
+    "avoid": ["AI magic", "revolutionary", "game-changer", "unleash", "stunning", "prompt engineering", "generate (in headlines)", "exclamation marks"]
+  },
+  "ctas": ["Try it free", "Start free, top up any time", "Make your first render"],
+  "features": [
+    { "id": "drop", "name": "Drop in a view", "shows": "Paste or drag a screenshot in. Nothing to set up.", "move": "The screenshot slides in from the edge and lands on the drop area; the area's corner marks close in; step 1 ticks.", "parts": ["Upload drop", "Steps", "Phone frame"], "format": "Reel 9:16, or the phone in a 4:5 post" },
+    { "id": "read", "name": "It reads the room", "shows": "Conceva names the parts, materials and light before it makes anything.", "move": "The view clears part by part while the read panel counts up. Labels land on each part. Mono numbers, never a lone spinner.", "parts": ["Read panel", "Part labels", "Progress bar", "Loader"], "format": "Reel 9:16, or a 4:5 carousel slide" },
+    { "id": "six", "name": "Six at once", "shows": "Six finished options from one screenshot.", "move": "Six tiles wait on the grid with the count in the mark, then land one by one, quickly.", "parts": ["Shot tile", "Loader count", "Grid"], "format": "Static 4:5, a 2 by 3 grid with the screenshot in the corner" },
+    { "id": "compare", "name": "Compare", "shows": "Model and render, the same view, one handle between them.", "move": "The handle sweeps from right to left at an even speed, holds on the render, then flicks back. One sweep per shot.", "parts": ["Compare slider", "Before and after labels"], "format": "Reel 9:16, or a looping 4:5 video post" },
+    { "id": "edit", "name": "Change one part", "shows": "Box an area and say what it should be. The rest stays put.", "move": "The box draws round the part, the chip types its change, the part swaps under a quick wipe. Then compare.", "parts": ["Brush and box", "Change chip", "Version strip", "Compare slider"], "format": "Carousel 4:5, three to five slides" },
+    { "id": "dress", "name": "Dress it", "shows": "Objects, styling and people added to a finished room.", "move": "Straight cuts between the versions: empty, dressed, lived in. The version strip ticks along.", "parts": ["Dress chips", "Version strip"], "format": "Carousel 4:5" },
+    { "id": "angles", "name": "Every angle", "shows": "Wide shots, close-ups and details from one view.", "move": "A quick run of crops, one per beat, each with its label.", "parts": ["Shot tile", "Label"], "format": "Reel 9:16" },
+    { "id": "start", "name": "Start free", "shows": "Three images free, then a plan or a top-up.", "move": "None needed. If it moves, the price counts in.", "parts": ["Plan card", "Primary button", "Works with"], "format": "Static 4:5" }
+  ],
+  "posts": [
+    { "n": 1, "title": "From screenshot to render", "format": "Reel 9:16, cover 4:5", "feature": "drop", "idea": "A SketchUp screenshot dropped in on a phone, the read, then six finished renders land.", "line": "From screenshot to realistic render in seconds.", "caption": "Screenshot the view you're working on. Conceva reads it and makes the finished room, no prompts. Three images free at conceva.ai." },
+    { "n": 2, "title": "How it works", "format": "Carousel 4:5, 5 slides", "feature": "six", "idea": "1 The screenshot. 2 It reads the room. 3 Six visuals. 4 Change one part. 5 Try it free.", "line": "One screenshot. Six visuals. No prompts.", "caption": "How Conceva works, in five slides." },
+    { "n": 3, "title": "Before and after", "format": "Video 4:5, looping", "feature": "compare", "idea": "A kitchen in SketchUp and the finished room, the compare handle sweeping across.", "line": "Your room, as drawn.", "caption": "Same view, same joinery. Just finished." },
+    { "n": 4, "title": "It reads the room", "format": "Reel 9:16", "feature": "read", "idea": "The read panel counts up as parts, materials and light are named on the view.", "line": "It reads the room. Parts, materials, light.", "caption": "Before it makes anything, Conceva reads your view and writes its own brief." },
+    { "n": 5, "title": "Six at once", "format": "Static 4:5", "feature": "six", "idea": "The screenshot small in the corner, six finished takes in a 2 by 3 grid.", "line": "Six options. One screenshot.", "caption": "Let the client choose. Six finished takes on one view, in a couple of minutes." },
+    { "n": 6, "title": "On your phone", "format": "Reel 9:16", "feature": "drop", "idea": "A hand holds the phone. Paste a view from the camera roll, watch the steps tick, the render lands.", "line": "Between meetings.", "caption": "Conceva works on your phone too. Paste a view, show the room." },
+    { "n": 7, "title": "Change one part", "format": "Carousel 4:5, 4 slides", "feature": "edit", "idea": "Box the worktop, ask for oak, the worktop swaps, compare.", "line": "Change one part. Keep the rest.", "caption": "Box any part and say what it should be. Each edit is a new version, your room kept as drawn." },
+    { "n": 8, "title": "Dress it", "format": "Carousel 4:5, 3 slides", "feature": "dress", "idea": "Empty room, dressed, people for scale.", "line": "Then dress it.", "caption": "Objects, styling and people, added to the room you drew." },
+    { "n": 9, "title": "Start free", "format": "Static 4:5", "feature": "start", "idea": "The plan card, three images free, top up any time, SketchUp and Revit marks.", "line": "Start free. Top up any time.", "caption": "Three images free, no card. conceva.ai" }
+  ]
+}
